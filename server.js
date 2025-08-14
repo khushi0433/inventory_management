@@ -53,6 +53,4 @@ app.use((error, req, res, next) => {
   res.status(500).render("error", { message: "Internal server error" })
 })
 
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`)
-})
+module.exports = app;
